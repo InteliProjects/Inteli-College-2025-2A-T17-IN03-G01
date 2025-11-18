@@ -1,0 +1,56 @@
+{
+  "model_type": "RandomForest Regressor",
+  "target_variable": "score",
+  "target_description": "Previsão de score de performance da localização (0-100)",
+  "input_features": [
+    "valor_medio",
+    "valor_std",
+    "valor_total",
+    "preco_medio",
+    "preco_std",
+    "estado_loja_<lambda>",
+    "regiao_cliente_<lambda>",
+    "lojas_tipo_<lambda>",
+    "categoria_chilli_<lambda>",
+    "total_clientes",
+    "variedade_produtos"
+  ],
+  "numeric_features": [
+    "valor_medio",
+    "valor_std",
+    "valor_total",
+    "preco_medio",
+    "preco_std",
+    "total_clientes",
+    "variedade_produtos"
+  ],
+  "categorical_features": [
+    "estado_loja_<lambda>",
+    "regiao_cliente_<lambda>",
+    "lojas_tipo_<lambda>",
+    "categoria_chilli_<lambda>"
+  ],
+  "performance_metrics": {
+    "r_squared_cv": 0.9324661917844571,
+    "r_squared_test": 0.8794007811044486,
+    "mean_absolute_error_test": 0.5346590909090907,
+    "root_mean_squared_error_test": 3.1097807191524094
+  },
+  "business_impact": {
+    "avg_revenue_model_picks": 87249.91341666668,
+    "avg_revenue_random_picks": 23830.38253977273,
+    "model_lift_per_decision": 63419.53087689394
+  },
+  "training_info": {
+    "training_date": "2025-09-25 15:30:45",
+    "training_samples": 349,
+    "test_samples": 88,
+    "cross_validation_folds": 5,
+    "best_hyperparameters": {
+      "regressor__max_depth": 20,
+      "regressor__min_samples_leaf": 1,
+      "regressor__min_samples_split": 2,
+      "regressor__n_estimators": 300
+    }
+  }
+}

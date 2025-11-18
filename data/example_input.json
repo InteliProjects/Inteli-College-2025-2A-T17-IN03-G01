@@ -1,0 +1,67 @@
+[
+  {
+    "valor_medio": 340.0,
+    "valor_std": 140.0,
+    "valor_total": 90000.0,
+    "preco_medio": 320.0,
+    "preco_std": 110.0,
+    "estado_loja_<lambda>": "SP",
+    "regiao_cliente_<lambda>": "METROPOLITANA DE SAO PAULO",
+    "lojas_tipo_<lambda>": "LOJA",
+    "categoria_chilli_<lambda>": "OCULOS",
+    "total_clientes": 180,
+    "variedade_produtos": 190
+  },
+  {
+    "valor_medio": 260.0,
+    "valor_std": 160.0,
+    "valor_total": 42000.0,
+    "preco_medio": 270.0,
+    "preco_std": 145.0,
+    "estado_loja_<lambda>": "RJ",
+    "regiao_cliente_<lambda>": "METROPOLITANA DO RIO DE JANEIRO",
+    "lojas_tipo_<lambda>": "QUIOSQUE",
+    "categoria_chilli_<lambda>": "OCULOS",
+    "total_clientes": 95,
+    "variedade_produtos": 125
+  },
+  {
+    "valor_medio": 190.0,
+    "valor_std": 220.0,
+    "valor_total": 21000.0,
+    "preco_medio": 225.0,
+    "preco_std": 165.0,
+    "estado_loja_<lambda>": "MG",
+    "regiao_cliente_<lambda>": "CENTRO DE MINAS",
+    "lojas_tipo_<lambda>": "QUIOSQUE",
+    "categoria_chilli_<lambda>": "OCULOS",
+    "total_clientes": 60,
+    "variedade_produtos": 75
+  },
+  {
+    "valor_medio": 300.0,
+    "valor_std": 175.0,
+    "valor_total": 52000.0,
+    "preco_medio": 310.0,
+    "preco_std": 155.0,
+    "estado_loja_<lambda>": "BA",
+    "regiao_cliente_<lambda>": "SALVADOR E REGIAO",
+    "lojas_tipo_<lambda>": "LOJA",
+    "categoria_chilli_<lambda>": "RELOGIOS",
+    "total_clientes": 115,
+    "variedade_produtos": 145
+  },
+  {
+    "valor_medio": 140.0,
+    "valor_std": 95.0,
+    "valor_total": 10500.0,
+    "preco_medio": 185.0,
+    "preco_std": 75.0,
+    "estado_loja_<lambda>": "AM",
+    "regiao_cliente_<lambda>": "MANAUS",
+    "lojas_tipo_<lambda>": "QUIOSQUE",
+    "categoria_chilli_<lambda>": "ACESSORIOS",
+    "total_clientes": 35,
+    "variedade_produtos": 45
+  }
+]

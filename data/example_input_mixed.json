@@ -1,0 +1,15 @@
+[
+  {
+    "valor_compra_mean": 295.5,
+    "valor_compra_std": 180.2,
+    "valor_compra_sum": 45000.0,
+    "preco_produto_mean": 305.7,
+    "preco_produto_std": 175.4,
+    "estado_loja_mode": "RJ",
+    "regiao_cliente_mode": "METROPOLITANA DO RIO DE JANEIRO",
+    "lojas_tipo_mode": "QUIOSQUE",
+    "categoria_chilli_mode": "OCULOS",
+    "ID_Cliente_nunique": 90,
+    "nome_produto_nunique": 125
+  }
+]
